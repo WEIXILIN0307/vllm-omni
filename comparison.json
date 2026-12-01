@@ -1,0 +1,136 @@
+{
+  "head": "2ac4ebcd2d28b190ce03b814fa7c88e4489e0fb1",
+  "model": "tiny randomly initialized Stable Diffusion 3 test checkpoint",
+  "setup": {
+    "gpu": "NVIDIA RTX A6000",
+    "dtype": "BF16",
+    "attention": "Torch SDPA",
+    "eager": true,
+    "width": 64,
+    "height": 64,
+    "n": 2,
+    "max_num_seqs": 2,
+    "denoising_steps": 5,
+    "guidance_scales": [
+      1,
+      4
+    ]
+  },
+  "dependencies": {
+    "vllm": "0.34.0",
+    "torch": "2.14.0+cu130",
+    "diffusers": "0.42.0"
+  },
+  "cases": [
+    {
+      "case": "A",
+      "prompt": "a red circle on a white background",
+      "max_sequence_length": 64,
+      "seed": 29
+    },
+    {
+      "case": "B",
+      "prompt": "a blue triangle above a yellow square on a white background",
+      "max_sequence_length": 128,
+      "seed": 30
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "cfg1-A-0",
+      "max_abs_rgb": 0,
+      "mean_abs_rgb": 0,
+      "same_decoded_pixels": true,
+      "psnr_db": null,
+      "nearest_wrong_pair_mean_abs_rgb": 30.091878255208332,
+      "rgb_sha256": {
+        "request": "3cf8a6f03d4695766be4414e5b749b45bdf1bf189ac165107829708c61acf92f",
+        "step": "3cf8a6f03d4695766be4414e5b749b45bdf1bf189ac165107829708c61acf92f"
+      }
+    },
+    {
+      "pair": "cfg1-A-1",
+      "max_abs_rgb": 0,
+      "mean_abs_rgb": 0,
+      "same_decoded_pixels": true,
+      "psnr_db": null,
+      "nearest_wrong_pair_mean_abs_rgb": 30.091878255208332,
+      "rgb_sha256": {
+        "request": "aafcb4eb61f3de6f711094c4fef1b79d6bbff2c169897212a392597c758ef2ef",
+        "step": "aafcb4eb61f3de6f711094c4fef1b79d6bbff2c169897212a392597c758ef2ef"
+      }
+    },
+    {
+      "pair": "cfg1-B-0",
+      "max_abs_rgb": 0,
+      "mean_abs_rgb": 0,
+      "same_decoded_pixels": true,
+      "psnr_db": null,
+      "nearest_wrong_pair_mean_abs_rgb": 31.668294270833332,
+      "rgb_sha256": {
+        "request": "bcf103b22c2c3465562edad94e2269b98eeeb3c4ad38948fa98dfec2b3efb6ca",
+        "step": "bcf103b22c2c3465562edad94e2269b98eeeb3c4ad38948fa98dfec2b3efb6ca"
+      }
+    },
+    {
+      "pair": "cfg1-B-1",
+      "max_abs_rgb": 0,
+      "mean_abs_rgb": 0,
+      "same_decoded_pixels": true,
+      "psnr_db": null,
+      "nearest_wrong_pair_mean_abs_rgb": 30.587972005208332,
+      "rgb_sha256": {
+        "request": "f967dd4533af5b7ae6f2392696d293b79bab52e582b61ef3a20a80bd526c1d3b",
+        "step": "f967dd4533af5b7ae6f2392696d293b79bab52e582b61ef3a20a80bd526c1d3b"
+      }
+    },
+    {
+      "pair": "cfg4-A-0",
+      "max_abs_rgb": 0,
+      "mean_abs_rgb": 0,
+      "same_decoded_pixels": true,
+      "psnr_db": null,
+      "nearest_wrong_pair_mean_abs_rgb": 30.351643880208332,
+      "rgb_sha256": {
+        "request": "b0fcb272aaa17de0f4556f17f050527e3205cf3619691eb064bae7b1f17094bf",
+        "step": "b0fcb272aaa17de0f4556f17f050527e3205cf3619691eb064bae7b1f17094bf"
+      }
+    },
+    {
+      "pair": "cfg4-A-1",
+      "max_abs_rgb": 0,
+      "mean_abs_rgb": 0,
+      "same_decoded_pixels": true,
+      "psnr_db": null,
+      "nearest_wrong_pair_mean_abs_rgb": 30.351643880208332,
+      "rgb_sha256": {
+        "request": "c13afcd21fd3210d9023e6968ee719c569852585fdb76811376ed4350f2b4af1",
+        "step": "c13afcd21fd3210d9023e6968ee719c569852585fdb76811376ed4350f2b4af1"
+      }
+    },
+    {
+      "pair": "cfg4-B-0",
+      "max_abs_rgb": 0,
+      "mean_abs_rgb": 0,
+      "same_decoded_pixels": true,
+      "psnr_db": null,
+      "nearest_wrong_pair_mean_abs_rgb": 31.34521484375,
+      "rgb_sha256": {
+        "request": "8712e3397e82bb96c6ce72f8554ae43e9d146a3a2ddeb7ac51f9d8578b0d1c70",
+        "step": "8712e3397e82bb96c6ce72f8554ae43e9d146a3a2ddeb7ac51f9d8578b0d1c70"
+      }
+    },
+    {
+      "pair": "cfg4-B-1",
+      "max_abs_rgb": 0,
+      "mean_abs_rgb": 0,
+      "same_decoded_pixels": true,
+      "psnr_db": null,
+      "nearest_wrong_pair_mean_abs_rgb": 30.999674479166668,
+      "rgb_sha256": {
+        "request": "70a616c580daf43f4d795b1531efeebeb9cd58c8c2399d755938ce840c9fae87",
+        "step": "70a616c580daf43f4d795b1531efeebeb9cd58c8c2399d755938ce840c9fae87"
+      }
+    }
+  ]
+}
